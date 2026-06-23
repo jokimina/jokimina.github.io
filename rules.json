@@ -1,0 +1,99 @@
+{
+  "version": "2.0.0",
+  "blockSites": [
+    {
+      "host": "reddit.com",
+      "desc": "Reddit nag cleanup",
+      "imp_status": true
+    },
+    {
+      "host": "quora.com",
+      "desc": "Quora signup wall cleanup",
+      "imp_status": true
+    },
+    {
+      "host": "x.com",
+      "desc": "X bottom bar cleanup",
+      "imp_status": true
+    },
+    {
+      "host": "twitter.com",
+      "desc": "Twitter bottom bar cleanup",
+      "imp_status": true
+    },
+    {
+      "host": "youtube.com",
+      "desc": "YouTube app prompt cleanup",
+      "imp_status": true
+    },
+    {
+      "host": "medium.com",
+      "desc": "Medium upsell cleanup",
+      "imp_status": true
+    },
+    {
+      "host": "instagram.com",
+      "desc": "Instagram nag cleanup",
+      "imp_status": true
+    },
+    {
+      "host": "facebook.com",
+      "desc": "Facebook nag cleanup",
+      "imp_status": true
+    }
+  ],
+  "nojumpSites": [
+    {
+      "host": "reddit.com",
+      "desc": "Stay on Reddit in Safari",
+      "imp_status": true
+    },
+    {
+      "host": "quora.com",
+      "desc": "Stay on Quora in Safari",
+      "imp_status": true
+    },
+    {
+      "host": "x.com",
+      "desc": "Stay on X in Safari",
+      "imp_status": true
+    },
+    {
+      "host": "youtube.com",
+      "desc": "Stay on YouTube in Safari",
+      "imp_status": true
+    },
+    {
+      "host": "instagram.com",
+      "desc": "Stay on Instagram in Safari",
+      "imp_status": true
+    }
+  ],
+  "showMoreSites": [
+    {
+      "host": "reddit.com",
+      "desc": "Remove tracking junk",
+      "imp_status": true
+    },
+    {
+      "host": "x.com",
+      "desc": "Clean shared links",
+      "imp_status": true
+    },
+    {
+      "host": "youtube.com",
+      "desc": "Strip campaign tags",
+      "imp_status": true
+    },
+    {
+      "host": "medium.com",
+      "desc": "Clean referral links",
+      "imp_status": true
+    },
+    {
+      "host": "quora.com",
+      "desc": "Clean redirected links",
+      "imp_status": true
+    }
+  ]
+}
